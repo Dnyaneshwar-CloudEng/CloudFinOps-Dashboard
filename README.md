@@ -1,4 +1,4 @@
-# ☁️ CloudFinOps – AWS Cloud Cost Monitoring & Optimization Dashboard
+# CloudFinOps – AWS Cloud Cost Monitoring & Optimization Dashboard
 
 ![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazonaws)
 ![Python](https://img.shields.io/badge/Language-Python-blue?logo=python)
