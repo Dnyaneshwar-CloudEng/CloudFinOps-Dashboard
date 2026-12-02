@@ -282,20 +282,6 @@ Through this project, I gained practical experience in:
 - Grafana dashboard configuration.
 - Cloud cost monitoring and FinOps concepts.
 - AWS infrastructure and cloud operations.
-  
-## 📸 Project Screenshots
-
-### 1. Grafana Dashboard
-![Grafana Dashboard](screenshots/grafana-dashboard.png)
-
-### 2. AWS Cost Explorer
-![AWS Cost Explorer](screenshots/aws-cost-explorer.png)
-
-### 3. MySQL Database
-![MySQL Database](screenshots/mysql-database.png)
-
-### 4. Automated Cost Data Collection
-![Cost Data Collection](screenshots/cost-data-collection.png)
 
 ## 👨‍💻 Author
 
